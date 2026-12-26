@@ -4,7 +4,7 @@ Retail wealth platforms, financial advisors, and retirement plan providers frequ
 
 ## Live Demo & Visual Preview
 
-- **Interactive Dashboard:** Launch locally with `streamlit run app/dashboard.py` *(or deploy to Streamlit Community Cloud and replace this line with your live URL)*.
+- **Interactive Dashboard:** [Launch Live Streamlit App](https://scf-retail-investing-gap.streamlit.app/) *(or run locally with `streamlit run app/dashboard.py`)*.
 
 ![Demographic Equity Gaps](assets/01_demographic_equity_gaps.png)
 
